@@ -507,9 +507,21 @@ Example terminal / log output:
 
 ---
 
-## Author
+## 📬 Contact
 
-**Kunal Kumar Goswami**
-B.Tech student and Python developer
+<p align="left">
+  <a href="mailto:kunalkmrgos@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+ 
+  <a href="https://github.com/kunal-kumar-goswami">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  
+  <a href="https://www.linkedin.com/in/kunalkumargoswami/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
+
 
 If this project helped you, consider giving the repository a star.
