@@ -1,0 +1,30 @@
+2026-12-18 20:46:49,443 INFO Report robot started
+2026-12-18 20:46:49,444 INFO Reading east.xlsx
+2026-12-18 20:46:49,696 INFO Reading north.xlsx
+2026-12-18 20:46:49,698 INFO Reading south.xlsx
+2026-12-18 20:46:49,701 INFO Reading west.xlsx
+2026-12-18 20:46:49,710 INFO Read 97 rows
+2026-12-18 20:46:50,512 ERROR The report robot failed
+Traceback (most recent call last):
+  File "c:\coding-programming\Office_report_bot\report.py", line 121, in <module>
+    main()
+  File "c:\coding-programming\Office_report_bot\report.py", line 61, in main
+    pdf.cell(text=title, new_x='LMARGIN', new_y='NEXT')
+  File "C:\coding-programming\Office_report_bot\.venv\lib\site-packages\fpdf\fpdf.py", line 150, in wrapper
+    return fn(self, *args, **kwargs)
+TypeError: cell() got an unexpected keyword argument 'text'
+2026-12-19 10:31:25,819 INFO Report robot started
+2026-12-19 10:31:25,821 INFO Reading east.xlsx
+2026-12-19 10:31:26,089 INFO Reading north.xlsx
+2026-12-19 10:31:26,094 INFO Reading south.xlsx
+2026-12-19 10:31:26,098 INFO Reading west.xlsx
+2026-12-19 10:31:26,105 INFO Read 97 rows
+2026-12-19 10:31:26,598 ERROR The report robot failed
+Traceback (most recent call last):
+  File "c:\coding-programming\Office_report_bot\report.py", line 121, in <module>
+    main()
+  File "c:\coding-programming\Office_report_bot\report.py", line 61, in main
+    pdf.cell(text=title, new_x='LMARGIN', new_y='NEXT')
+  File "C:\coding-programming\Office_report_bot\.venv\lib\site-packages\fpdf\fpdf.py", line 150, in wrapper
+    return fn(self, *args, **kwargs)
+TypeError: cell() got an unexpected keyword argument 'text'
