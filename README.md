@@ -93,7 +93,7 @@ Office_report_bot/
 For experienced users. Beginners should follow the [Step-by-Step Setup](#step-by-step-setup) instead.
 
 ```bash
-git clone https://github.com/<your-username>/Office_report_bot.git
+git clone https://github.com/kunal-kumar-goswami/Office_report_bot.git
 cd Office_report_bot
 uv python pin 3.12
 # replace pyproject.toml with the version in Step 5, then:
