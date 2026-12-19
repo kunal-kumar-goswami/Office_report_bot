@@ -145,11 +145,11 @@ You should see a version number for each. If you see "command not found" or "not
 ### Step 2: Download the project
 
 ```bash
-git clone https://github.com/<your-username>/Office_report_bot.git
+git clone https://github.com/kunal-kumar-goswami/Office_report_bot.git
 cd Office_report_bot
 ```
 
-Replace `<your-username>` with the GitHub username of the repository owner. The second command moves you into the project folder. **Run every later command from inside this folder.**
+The second command moves you into the project folder. **Run every later command from inside this folder.**
 
 ### Step 3: Open the project in an editor
 
