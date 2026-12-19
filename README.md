@@ -24,7 +24,7 @@ Drop your Excel files into the `sales/` folder, run one command, and the report 
 - [Troubleshooting](#troubleshooting)
 - [Security Notes](#security-notes)
 - [Customization Ideas](#customization-ideas)
-- [Author](#author)
+  
 
 ---
 
