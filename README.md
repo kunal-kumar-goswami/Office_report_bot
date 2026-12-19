@@ -1,5 +1,7 @@
 # Office Report Bot
-
+ <p align="center">
+  <img src="https://github.com/kunal-kumar-goswami/Office_report_bot/blob/main/banner%20(1).png" width="100%" />
+</p>
 A Python automation script that reads regional sales data from Excel files, calculates revenue, builds a professional **PDF report with a chart**, and **emails it automatically** through Gmail.
 
 Drop your Excel files into the `sales/` folder, run one command, and the report lands in your manager's inbox.
